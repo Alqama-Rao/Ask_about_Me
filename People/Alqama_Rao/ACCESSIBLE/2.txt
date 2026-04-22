@@ -1,0 +1,12 @@
+
+this is a text about Alqama's skillset. the name of text is The Skillset.
+
+the text is as follows:
+Alqama's skill set encompasses a wide array of programming languages, frameworks, and tools essential for modern-day technology
+roles. Proficient in Python, SQL, Nodejs, and HTML/CSS, he demonstrates versatility in software development.
+His expertise extends to libraries and frameworks such as OpenCV, MediaPipe, and Flask, enabling him to tackle complex challenges
+in computer vision and web development. Moreover, his familiarity with tools like Git, Apache Airflow,
+and Kubernetes underscores his ability to streamline workflows and deploy scalable solutions with efficiency.
+With a keen interest in cloud platforms and data science, coupled with a continuous drive for learning through
+certifications from industry leaders like Google Cloud, Microsoft, and IBM, Alqama Rao stands as a dynamic professional
+poised to make significant contributions in the ever-evolving landscape of technology.

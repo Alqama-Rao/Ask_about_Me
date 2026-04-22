@@ -1,0 +1,11 @@
+streamlit==1.31.1
+langchain==0.1.5
+langchain-community==0.0.18
+langchain-core==0.1.23
+numpy==1.26.2
+openai==0.27.10
+scikit-learn
+python-dotenv==1.0.1
+matplotlib==3.8.3
+matplotlib-inline==0.1.6
+plotly==5.20.0

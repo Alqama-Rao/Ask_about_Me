@@ -1,0 +1,12 @@
+
+this is a text about Alqama's Professional experience. the name of text is The Professional Experience.
+
+the text is as follows:
+In his professional endeavors, Alqama Rao has showcased a remarkable blend of technical prowess and innovation.
+As a Backend Developer at Entrolics LLC, he played a pivotal role in integrating advanced technologies such as
+Apache Airflow and OpenAI into projects for the World Bank. His contributions led to significant improvements
+in data processing efficiency and chatbot performance, underscoring his ability to leverage emerging technologies for tangible
+results. Prior to this, his role as a Data Integration and Quality Assurance Engineer at Astera Softwares
+equipped him with a keen eye for detail and a commitment to delivering high-quality solutions that meet client needs.
+Additionally, his experience as a Computer Vision Research Engineer at CronySoft allowed him to hone his skills in
+developing real-world applications, such as an Attendance Management Project utilizing CCTV footage and face recognition algorithms.
